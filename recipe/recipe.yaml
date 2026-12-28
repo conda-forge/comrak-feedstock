@@ -1,5 +1,5 @@
 context:
-  version: "1.4.0"
+  version: "1.5.0"
 
 package:
   name: comrak
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/kivikakk/comrak/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: 3987c0f16bd07f5dc1aaf7744f8a2190e2320892070dcd03f2c130dc51fc7129
+  sha256: 0cee20ce9f067ecfc406508fcb2a62d3b66047b0ccdbc4795fd8dd8e9acffa1c
 
 build:
   number: 0
